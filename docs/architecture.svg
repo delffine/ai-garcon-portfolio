@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1240" viewBox="0 0 1640 1240">
+  <defs>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', 'Inter', Arial, sans-serif; }
+    .gt { font-size: 15px; font-weight: 700; fill: #475569; letter-spacing: 1.2px; }
+    .gt2 { font-size: 15px; font-weight: 700; fill: #334155; letter-spacing: .6px; }
+    .hint { font-size: 12px; fill: #64748b; }
+    .stage { font-size: 13px; font-weight: 700; letter-spacing: .7px; }
+    .sub { font-size: 12px; font-weight: 600; fill: #475569; letter-spacing: .8px; }
+    .card-title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+    .card-title-s { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .card-text { font-size: 11.5px; fill: #475569; }
+    .card-text-s { font-size: 11px; fill: #475569; }
+    .blue-title { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .blue-text { font-size: 11.5px; fill: #dbeafe; }
+    .green-title { font-size: 14px; font-weight: 700; fill: #065f46; }
+    .purple-title { font-size: 14.5px; font-weight: 700; fill: #6b21a8; }
+    .pv-title { font-size: 16px; font-weight: 700; fill: #ffffff; }
+    .pv-sub { font-size: 12.5px; fill: #e9d5ff; }
+    .pv-head { font-size: 12px; font-weight: 700; fill: #ddd6fe; }
+    .pv-text { font-size: 11.5px; fill: #f3e8ff; }
+    .label { font-size: 10.5px; fill: #64748b; }
+  </style>
+
+  <rect x="0" y="0" width="1640" height="1240" fill="#ffffff"/>
+
+  <!-- ================= контейнеры ================= -->
+  <rect x="40" y="28" width="1090" height="176" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="40" y="228" width="1090" height="964" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="1160" y="28" width="440" height="1164" rx="16" fill="#faf5ff" stroke="#a855f7" stroke-width="1.2"/>
+
+  <rect x="64" y="274" width="1042" height="246" rx="14" fill="#f5f8ff" stroke="#3b82f6" stroke-width="1.2"/>
+  <rect x="64" y="544" width="1042" height="160" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="64" y="728" width="1042" height="440" rx="14" fill="#f0fdf4" stroke="#059669" stroke-width="1.2"/>
+
+  <!-- ================= заголовки групп ================= -->
+  <text x="64" y="56" class="gt">КАНАЛЫ ОБЩЕНИЯ</text>
+  <text x="1106" y="57" class="hint" text-anchor="end">текст и голос · один диалог</text>
+  <text x="64" y="258" class="gt2">ПРИЛОЖЕНИЕ</text>
+  <text x="1106" y="257" class="hint" text-anchor="end">Python · FastAPI · PostgreSQL</text>
+  <text x="1186" y="58" class="gt" style="fill:#7e22ce">ВНЕШНИЕ СЕРВИСЫ</text>
+  <text x="1574" y="58" class="hint" text-anchor="end">HTTPS · ключи в .env</text>
+
+  <text x="84" y="300" class="stage" fill="#1d4ed8">ЭТАП 1 — ДИАЛОГ И ИИ-ОФИЦИАНТ</text>
+  <text x="1086" y="300" class="hint" text-anchor="end">входящее сообщение → ответ гостю</text>
+  <text x="84" y="572" class="sub">ДАННЫЕ (PostgreSQL)</text>
+  <text x="1086" y="572" class="hint" text-anchor="end">цены, состав и суммы — только отсюда</text>
+  <text x="84" y="756" class="stage" fill="#047857">ИНТЕРФЕЙС КОМАНДЫ КАФЕ</text>
+  <text x="1086" y="756" class="hint" text-anchor="end">веб-админка и публичное табло</text>
+
+  <!-- ================= стрелки ================= -->
+  <!-- каналы → приложение -->
+  <path d="M 231 184 V 222" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 585 184 V 222" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 939 184 V 222" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- конвейер диалога -->
+  <path d="M 408 368 H 420" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 748 368 H 760" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- ИИ-официант → ИИ-шлюз -->
+  <path d="M 1088 368 H 1178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="1120" y="360" class="label" text-anchor="middle">HTTPS</text>
+
+  <!-- канальный слой → Telegram Bot API (с разрывом на пересечении с SQL-стрелкой) -->
+  <path d="M 180 420 V 448 Q 180 456 188 456 H 910" fill="none" stroke="#64748b" stroke-width="1.6"/>
+  <path d="M 942 456 H 1178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="560" y="450" class="label" text-anchor="middle">ответы гостю · уведомления дежурному</text>
+
+  <!-- канальный слой → VK API (с разрывом на пересечении с SQL-стрелкой) -->
+  <path d="M 300 420 V 478 Q 300 486 308 486 H 910" fill="none" stroke="#64748b" stroke-width="1.6"/>
+  <path d="M 942 486 H 1137 Q 1145 486 1145 494 V 632 Q 1145 640 1153 640 H 1178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="560" y="480" class="label" text-anchor="middle">messages.send · ответы гостю</text>
+
+  <!-- ИИ-официант → данные (SQL) -->
+  <path d="M 926 420 V 538" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="936" y="530" class="label">SQL</text>
+
+  <!-- данные → интерфейс (пунктир) -->
+  <path d="M 203 704 V 722" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <path d="M 968 704 V 722" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+
+  <!-- ================= каналы ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="64" y="76" width="334" height="108" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="418" y="76" width="334" height="108" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="772" y="76" width="334" height="108" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="231" y="106" class="card-title" text-anchor="middle">Telegram</text>
+  <text x="231" y="130" class="card-text" text-anchor="middle">aiogram · long polling</text>
+  <text x="231" y="150" class="card-text" text-anchor="middle">текст и голосовые сообщения</text>
+  <text x="231" y="170" class="card-text" text-anchor="middle">кнопки подтверждения заказа</text>
+
+  <text x="585" y="106" class="card-title" text-anchor="middle">ВКонтакте</text>
+  <text x="585" y="130" class="card-text" text-anchor="middle">Callback API · FastAPI (app/vk)</text>
+  <text x="585" y="150" class="card-text" text-anchor="middle">вебхук /vk/callback · проверка secret</text>
+  <text x="585" y="170" class="card-text" text-anchor="middle">сообщения сообщества</text>
+
+  <text x="939" y="106" class="card-title" text-anchor="middle">Голос и текст</text>
+  <text x="939" y="130" class="card-text" text-anchor="middle">распознавание речи (STT)</text>
+  <text x="939" y="150" class="card-text" text-anchor="middle">голосовое → текст → тот же диалог</text>
+  <text x="939" y="170" class="card-text" text-anchor="middle">лимит длительности сообщения</text>
+
+  <!-- ================= этап 1 ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="84" y="316" width="324" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="424" y="316" width="324" height="104" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="764" y="316" width="324" height="104" rx="12" fill="#2563eb"/>
+  </g>
+  <text x="246" y="344" class="card-title" text-anchor="middle">Канальный слой</text>
+  <text x="246" y="366" class="card-text" text-anchor="middle">app/bot/handlers.py · app/vk/webhook.py</text>
+  <text x="246" y="384" class="card-text" text-anchor="middle">Telegram long polling · VK Callback API</text>
+  <text x="246" y="402" class="card-text" text-anchor="middle">голос → текст (STT) · MessageContext</text>
+
+  <text x="586" y="344" class="card-title" text-anchor="middle">Общая логика</text>
+  <text x="586" y="366" class="card-text" text-anchor="middle">app/services/bot_service.py</text>
+  <text x="586" y="384" class="card-text" text-anchor="middle">настройки · график кухни · лимиты</text>
+  <text x="586" y="402" class="card-text" text-anchor="middle">самовывоз · ручной режим · возврат бота</text>
+
+  <text x="926" y="344" class="blue-title" text-anchor="middle">ИИ-официант</text>
+  <text x="926" y="366" class="blue-text" text-anchor="middle">app/ai/agent.py · tools.py</text>
+  <text x="926" y="384" class="blue-text" text-anchor="middle">search_products · get_cart</text>
+  <text x="926" y="402" class="blue-text" text-anchor="middle">add/update/remove · save · confirm</text>
+
+  <!-- ================= данные ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="84" y="584" width="239" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="339" y="584" width="239" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="594" y="584" width="239" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="849" y="584" width="239" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="203" y="610" class="card-title-s" text-anchor="middle">products</text>
+  <text x="203" y="634" class="card-text-s" text-anchor="middle">каталог · категории · синонимы</text>
+  <text x="203" y="654" class="card-text-s" text-anchor="middle">цены и состав — источник истины</text>
+
+  <text x="458" y="610" class="card-title-s" text-anchor="middle">carts · cart_items</text>
+  <text x="458" y="634" class="card-text-s" text-anchor="middle">активная корзина гостя</text>
+  <text x="458" y="654" class="card-text-s" text-anchor="middle">количество · сумма · самовывоз</text>
+
+  <text x="713" y="610" class="card-title-s" text-anchor="middle">orders · order_status_log</text>
+  <text x="713" y="634" class="card-text-s" text-anchor="middle">заказы и история статусов</text>
+  <text x="713" y="654" class="card-text-s" text-anchor="middle">метка подозрительного заказа</text>
+
+  <text x="968" y="610" class="card-title-s" text-anchor="middle">Настройки и журнал</text>
+  <text x="968" y="634" class="card-text-s" text-anchor="middle">service_settings · ai_dialog_logs</text>
+  <text x="968" y="654" class="card-text-s" text-anchor="middle">настройки без перезапуска</text>
+
+  <!-- ================= интерфейс ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="84" y="772" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+    <rect x="424" y="772" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+    <rect x="764" y="772" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+    <rect x="84" y="932" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+    <rect x="424" y="932" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+    <rect x="764" y="932" width="324" height="140" rx="12" fill="#ffffff" stroke="#d1fae5"/>
+  </g>
+  <text x="246" y="800" class="green-title" text-anchor="middle">Админка · Обзор</text>
+  <text x="246" y="824" class="card-text" text-anchor="middle">выручка · средний чек · корзины</text>
+  <text x="246" y="844" class="card-text" text-anchor="middle">время ожидания и приготовления</text>
+  <text x="246" y="864" class="card-text" text-anchor="middle">индикаторы статусов и продажи по дням</text>
+
+  <text x="586" y="800" class="green-title" text-anchor="middle">Админка · Заказы и товары</text>
+  <text x="586" y="824" class="card-text" text-anchor="middle">статусы и история изменений</text>
+  <text x="586" y="844" class="card-text" text-anchor="middle">фильтры: период · статус · офис · поиск</text>
+  <text x="586" y="864" class="card-text" text-anchor="middle">импорт меню CSV/XLSX · карточка товара</text>
+
+  <text x="926" y="800" class="green-title" text-anchor="middle">Админка · Настройки и доступ</text>
+  <text x="926" y="824" class="card-text" text-anchor="middle">настройки применяются без перезапуска</text>
+  <text x="926" y="844" class="card-text" text-anchor="middle">подключения и секреты</text>
+  <text x="926" y="864" class="card-text" text-anchor="middle">учётки и роли: admin · manager · branch</text>
+
+  <text x="246" y="960" class="green-title" text-anchor="middle">Дежурный в Telegram</text>
+  <text x="246" y="984" class="card-text" text-anchor="middle">новый заказ · сообщение гостя</text>
+  <text x="246" y="1004" class="card-text" text-anchor="middle">метка «подозрительный заказ»</text>
+  <text x="246" y="1024" class="card-text" text-anchor="middle">перенаправление заказа на точку</text>
+
+  <text x="586" y="960" class="green-title" text-anchor="middle">Передача диалога человеку</text>
+  <text x="586" y="984" class="card-text" text-anchor="middle">команда переключения на дежурного</text>
+  <text x="586" y="1004" class="card-text" text-anchor="middle">дежурный отвечает из Telegram-чата</text>
+  <text x="586" y="1024" class="card-text" text-anchor="middle">возврат бота командой</text>
+
+  <text x="926" y="960" class="green-title" text-anchor="middle">Публичное табло</text>
+  <text x="926" y="984" class="card-text" text-anchor="middle">заказы кухни и выдачи на экране</text>
+  <text x="926" y="1004" class="card-text" text-anchor="middle">обновляется автоматически</text>
+  <text x="926" y="1024" class="card-text" text-anchor="middle">телефон гостя скрыт</text>
+
+  <rect x="84" y="1092" width="1004" height="56" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+  <text x="586" y="1118" class="card-text" text-anchor="middle">Веб-админка — FastAPI + Jinja2 (app/admin); табло открыто без входа; филиал видит только заказы своей точки</text>
+  <text x="586" y="1138" class="card-text" text-anchor="middle">Роли перечитываются из БД на каждом запросе: отключение учётки действует сразу</text>
+
+  <!-- ================= внешние сервисы ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="1184" y="86" width="392" height="330" rx="12" fill="#7c3aed"/>
+    <rect x="1184" y="436" width="392" height="130" rx="12" fill="#ffffff" stroke="#c084fc"/>
+    <rect x="1184" y="586" width="392" height="120" rx="12" fill="#ffffff" stroke="#c084fc"/>
+    <rect x="1184" y="726" width="392" height="140" rx="12" fill="#ffffff" stroke="#c084fc"/>
+    <rect x="1184" y="886" width="392" height="150" rx="12" fill="#ffffff" stroke="#c084fc" stroke-dasharray="5 4"/>
+    <rect x="1184" y="1056" width="392" height="100" rx="12" fill="#ffffff" stroke="#c084fc"/>
+  </g>
+  <text x="1380" y="116" class="pv-title" text-anchor="middle">ИИ-шлюз</text>
+  <text x="1380" y="140" class="pv-sub" text-anchor="middle">OpenAI-совместимый API</text>
+  <line x1="1208" y1="156" x2="1552" y2="156" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="1380" y="182" class="pv-head" text-anchor="middle">Диалог</text>
+  <text x="1380" y="204" class="pv-text" text-anchor="middle">chat/completions · вызов инструментов</text>
+  <text x="1380" y="222" class="pv-text" text-anchor="middle">структурированный JSON-ответ</text>
+  <text x="1380" y="240" class="pv-text" text-anchor="middle">промпт + реальные разделы меню</text>
+  <text x="1380" y="272" class="pv-head" text-anchor="middle">Голос</text>
+  <text x="1380" y="294" class="pv-text" text-anchor="middle">STT: голосовое → текст</text>
+  <text x="1380" y="312" class="pv-text" text-anchor="middle">язык ru · лимит длительности</text>
+  <text x="1380" y="344" class="pv-head" text-anchor="middle">Границы модели</text>
+  <text x="1380" y="366" class="pv-text" text-anchor="middle">цены и состав — только из БД</text>
+  <text x="1380" y="384" class="pv-text" text-anchor="middle">заказ создаётся после подтверждения</text>
+
+  <text x="1380" y="466" class="purple-title" text-anchor="middle">Telegram Bot API</text>
+  <text x="1380" y="490" class="card-text" text-anchor="middle">long polling · ответы гостю</text>
+  <text x="1380" y="510" class="card-text" text-anchor="middle">уведомления дежурному о заказах</text>
+  <text x="1380" y="530" class="card-text" text-anchor="middle">чат дежурного для ответов гостям</text>
+
+  <text x="1380" y="616" class="purple-title" text-anchor="middle">VK API</text>
+  <text x="1380" y="640" class="card-text" text-anchor="middle">messages.send · ответы гостю</text>
+  <text x="1380" y="660" class="card-text" text-anchor="middle">Callback API: входящие события</text>
+  <text x="1380" y="680" class="card-text" text-anchor="middle">проверка секрета вебхука</text>
+
+  <text x="1380" y="756" class="purple-title" text-anchor="middle">Ключи и настройки</text>
+  <text x="1380" y="780" class="card-text" text-anchor="middle">.env · .env.secrets (права 600)</text>
+  <text x="1380" y="800" class="card-text" text-anchor="middle">токены Telegram и ВК, ключ ИИ-шлюза</text>
+  <text x="1380" y="820" class="card-text" text-anchor="middle">service_settings: модель, промпт, лимиты,</text>
+  <text x="1380" y="840" class="card-text" text-anchor="middle">график кухни, точки самовывоза</text>
+
+  <text x="1380" y="916" class="pv-head" text-anchor="middle" style="fill:#7e22ce">Принципы продукта</text>
+  <text x="1380" y="940" class="card-text" text-anchor="middle">только данные каталога: модель не</text>
+  <text x="1380" y="960" class="card-text" text-anchor="middle">придумывает цены, состав и суммы</text>
+  <text x="1380" y="984" class="card-text" text-anchor="middle">человек в контуре: дежурный в Telegram</text>
+  <text x="1380" y="1004" class="card-text" text-anchor="middle">подтверждение перед оформлением заказа</text>
+
+  <text x="1380" y="1086" class="purple-title" text-anchor="middle">Развёртывание</text>
+  <text x="1380" y="1110" class="card-text" text-anchor="middle">systemd: garcon-bot · garcon-admin · garcon-vk</text>
+  <text x="1380" y="1130" class="card-text" text-anchor="middle">nginx + HTTPS · отдельные .env на сервере</text>
+
+  <text x="1380" y="1180" class="hint" text-anchor="middle">Стрелки — HTTP-запросы приложения к каналам и ИИ</text>
+</svg>

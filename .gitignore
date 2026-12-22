@@ -4,3 +4,6 @@
 !.gitignore
 !images/
 !images/*.jpg
+!docs/
+!docs/architecture.svg
+!docs/architecture.png
